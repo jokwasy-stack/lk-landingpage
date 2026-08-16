@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express-Livraison Inc. | Service de Livraison Ultra-Rapide à Québec</title>
+  <meta name="description" content="Service de livraison rapide et sur-mesure à Québec et Lévis. Colis livrés en moins de 2 heures avec suivi GPS en direct. Tarifs transparents 7j/7.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#" class="logo" id="logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="3" width="15" height="13" rx="2"></rect>
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+          </svg>
+        </div>
+        <div class="logo-text">
+          Express-<span>Livraison</span> <span class="logo-tag">QC</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+          <li><a href="#comment-ca-marche" class="nav-link">Comment ça marche</a></li>
+          <li><a href="#tarifs" class="nav-link">Tarifs</a></li>
+          <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary" id="openDevisBtnHeader">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+          Obtenir un devis
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu mobile">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="accueil">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="hero-badge-pulse"></span>
+              <span>Disponibilité 24/7 dans la grande région de Québec</span>
+            </div>
+
+            <h1 class="hero-title">
+              Vos colis livrés à Québec en <span class="gradient-text">moins de 2h</span>.
+            </h1>
+
+            <p class="hero-description">
+              Express-Livraison Inc. est le partenaire logistique ultra-rapide des particuliers et entreprises à Québec et Lévis. Coursiers dédiés, suivi GPS en direct et zéro stress.
+            </p>
+
+            <div class="hero-cta-group">
+              <button class="btn btn-primary" id="heroCtaDevis">
+                Expédier un colis
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+              <a href="#comment-ca-marche" class="btn btn-secondary">
+                En savoir plus
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-item">
+                <h3>99.8%</h3>
+                <p>Livraisons à temps</p>
+              </div>
+              <div class="stat-item">
+                <h3>< 45 min</h3>
+                <p>Temps moyen en ville</p>
+              </div>
+              <div class="stat-item">
+                <h3>15 000+</h3>
+                <p>Colis livrés / an</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-wrapper">
+              <img src="assets/hero-delivery.png" alt="Fourgonnette Express-Livraison Québec" class="hero-image">
+            </div>
+
+            <!-- Floating Badges -->
+            <div class="floating-card floating-card-1">
+              <div class="fc-icon green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <div class="fc-text">
+                <h4>Livré avec succès!</h4>
+                <p>Quartier Petit Champlain • Il y a 4 min</p>
+              </div>
+            </div>
+
+            <div class="floating-card floating-card-2">
+              <div class="fc-icon blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div class="fc-text">
+                <h4>Coursier en route</h4>
+                <p>Sainte-Foy ➔ Haute-Ville (3.4 km)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Tracking Widget -->
+        <div class="tracking-bar">
+          <form class="tracking-form" id="trackingForm">
+            <div class="tracking-input-group">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input type="text" class="tracking-input" id="trackingInput" placeholder="Saisissez votre numéro de suivi (ex: EXP-8892)" required>
+            </div>
+            <button type="submit" class="btn btn-cyan">
+              Suivre le colis
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION COMMENT ÇA MARCHE (3 ÉTAPES) -->
+    <section class="how-it-works" id="comment-ca-marche">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tag">Processus Simple</span>
+          <h2 class="section-title">Comment ça marche ?</h2>
+          <p class="section-subtitle">Faites livrer vos plis et marchandises à Québec en 3 étapes d'une simplicité remarquable.</p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Étape 1 -->
+          <div class="step-card">
+            <span class="step-number">01</span>
+            <div class="step-icon-wrapper">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>1. Demandez en 1 minute</h3>
+            <p>Remplissez le formulaire en ligne ou contactez notre centrale à Québec. Obtenez une estimation de tarif instantanée et sans engagement.</p>
+            <span class="step-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Prix fixe garanti
+            </span>
+          </div>
+
+          <!-- Étape 2 -->
+          <div class="step-card">
+            <span class="step-number">02</span>
+            <div class="step-icon-wrapper">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" rx="2"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3>2. Ramassage Flash</h3>
+            <p>Notre coursier le plus proche est dépêché immédiatement. Ramassage en moins de 30 minutes à votre domicile, magasin ou bureau.</p>
+            <span class="step-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Enlèvement < 30 min
+            </span>
+          </div>
+
+          <!-- Étape 3 -->
+          <div class="step-card">
+            <span class="step-number">03</span>
+            <div class="step-icon-wrapper">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>3. Suivi & Remise</h3>
+            <p>Suivez le trajet de votre colis en direct sur la carte avec lien SMS. Remise sécurisée en main propre avec signature électronique.</p>
+            <span class="step-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Preuve de livraison instantanée
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION TARIFS (3 OFFRES) -->
+    <section class="pricing" id="tarifs">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tag">Tarifications Claires</span>
+          <h2 class="section-title">Des tarifs transparents, sans surprise</h2>
+          <p class="section-subtitle">Des forfaits adaptés pour tous vos besoins de livraison dans la région de Québec et Lévis.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Offre 1 -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Express Urbain</h3>
+              <p>Idéal pour les envois locaux de documents ou petits colis urgents.</p>
+            </div>
+
+            <div class="pricing-amount">
+              <span class="price-currency">$</span>
+              <span class="price-val">25</span>
+              <span class="price-unit"> / envoi</span>
+            </div>
+
+            <ul class="pricing-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Livraison en moins de 2 heures
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Zone Centre-Ville de Québec
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Jusqu'à 5 kg inclus
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Confirmation SMS de livraison
+              </li>
+              <li class="disabled">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                Coursier VIP dédié sur-mesure
+              </li>
+            </ul>
+
+            <button class="btn btn-secondary open-devis-modal" data-plan="Express Urbain">Choisir cette offre</button>
+          </div>
+
+          <!-- Offre 2 (Featured) -->
+          <div class="pricing-card featured">
+            <span class="popular-badge">Plus Populaire</span>
+            
+            <div class="pricing-header">
+              <h3>Région de la Capitale Nationale et Lévis</h3>
+              <p>Le choix idéal des PME et commerces pour des livraisons garanties.</p>
+            </div>
+
+            <div class="pricing-amount">
+              <span class="price-currency">$</span>
+              <span class="price-val">35</span>
+              <span class="price-unit"> / envoi</span>
+            </div>
+
+            <ul class="pricing-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Livraison garantie le jour même
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Zone Grande Région (Québec + Lévis)
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Jusqu'à 20 kg inclus
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Suivi GPS en direct par lien Web
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Assurance colis incluse (jusqu'à 500$)
+              </li>
+            </ul>
+
+            <button class="btn btn-primary open-devis-modal" data-plan="Région de la Capitale Nationale et Lévis">Commander maintenant</button>
+          </div>
+
+          <!-- Offre 3 -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Sur-Mesure Entreprise</h3>
+              <p>Pour les entreprises nécessitant une flotte dédiée ou envois réguliers.</p>
+            </div>
+
+            <div class="pricing-amount">
+              <span class="price-val" style="font-size: 2.2rem;">Sur Devis</span>
+            </div>
+
+            <ul class="pricing-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Livreur ou camion dédié à la journée
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Facturation mensuelle consolidée
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                API d'intégration pour boutiques e-commerce
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Gestionnaire de compte dédié 24/7
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Garantie de service SLA stricte
+              </li>
+            </ul>
+
+            <button class="btn btn-secondary open-devis-modal" data-plan="Sur-Mesure Entreprise">Demander une offre corporate</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION TÉMOIGNAGES (3 AVIS) -->
+    <section class="testimonials" id="temoignages">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tag">Avis Clients</span>
+          <h2 class="section-title">Ce que disent nos clients à Québec</h2>
+          <p class="section-subtitle">Découvrez les retours d'expérience de commerçants et résidents de la région.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Avis 1 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              </div>
+              <p class="quote-text">
+                « Un service exceptionnel ! Nous devions faire livrer des pièces artisanales fragiles du Petit Champlain vers Charlesbourg. Le livreur est arrivé en 20 minutes, professionnel et très courtois. »
+              </p>
+            </div>
+
+            <div class="author-info">
+              <div class="author-avatar">ST</div>
+              <div class="author-details">
+                <h4>Sophie Tremblay</h4>
+                <p>Propriétaire, Boutique Artisanale Petit Champlain</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Avis 2 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              </div>
+              <p class="quote-text">
+                « Pour notre cabinet d'avocats sur Grande Allée, la livraison confidentielle de contrats le jour même est critique. Express-Livraison Inc. n'a jamais failli à la tâche en 2 ans de partenariat. »
+              </p>
+            </div>
+
+            <div class="author-info">
+              <div class="author-avatar">MR</div>
+              <div class="author-details">
+                <h4>Me Marc-André Roy</h4>
+                <p>Associé, Roy & Gauthier Avocats</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Avis 3 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              </div>
+              <p class="quote-text">
+                « J'avais oublié mes clés importantes à Lévis alors que j'étais bloqué à Sainte-Foy. En moins d'une heure, c'était réglé grâce à leur système de suivi en temps réel. Bravo l'équipe ! »
+              </p>
+            </div>
+
+            <div class="author-info">
+              <div class="author-avatar">JG</div>
+              <div class="author-details">
+                <h4>Jean-Philippe Gagnon</h4>
+                <p>Résident, Sainte-Foy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="cta-banner">
+      <div class="container cta-content">
+        <h2>Prêt à expédier votre colis dès maintenant ?</h2>
+        <p>Commandez votre livraison en quelques clics ou discutez avec un de nos conseillers logistiques à Québec.</p>
+        <div class="cta-buttons">
+          <button class="btn btn-primary open-devis-modal">
+            Commandez une livraison
+          </button>
+          <a href="tel:5147787922" class="btn btn-secondary" style="background-color: transparent; color: #ffffff; border-color: rgba(255,255,255,0.4);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            514 778 7922
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER SECTION -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <a href="#" class="logo" style="color: #ffffff;">
+            <div class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13" rx="2"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <span>Express-Livraison Inc.</span>
+          </a>
+          <p>
+            Votre spécialiste de confiance pour la livraison rapide, coursier dédié et logistique du dernier kilomètre dans la grande région de Québec.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="X / Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#comment-ca-marche">Comment ça marche</a></li>
+            <li><a href="#tarifs">Nos Tarifs</a></li>
+            <li><a href="#temoignages">Avis Clients</a></li>
+            <li><a href="#contact">Nous contacter</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Livraison Express Urbaine</a></li>
+            <li><a href="#">Courrier Médical & Juridique</a></li>
+            <li><a href="#">Logistique E-commerce</a></li>
+            <li><a href="#">Transport Québec - Lévis</a></li>
+            <li><a href="#">Colis Sur-Mesure 24/7</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="footer-heading">Coordonnées Québec</h4>
+          <ul class="contact-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>1576 rue de Saint-Julien Québec (QC) G3E 1B8</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>514 778 7922</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>contact@express-livraison-quebec.ca</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Service de livraison 24h / 24, 7j / 7</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Express-Livraison Inc. Tous droits réservés. Fabriqué avec fierté à Québec, Canada.</p>
+        <div>
+          <a href="#" style="margin-right: 1.5rem; color: #94a3b8;">Politique de confidentialité</a>
+          <a href="#" style="color: #94a3b8;">Conditions de service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DEVIS / COMMANDE -->
+  <div class="modal-overlay" id="devisModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeDevisModal">&times;</button>
+      <div class="modal-header">
+        <h3>Demander une livraison</h3>
+        <p>Remplissez ce formulaire et recevez la confirmation de votre coursier sous 5 minutes.</p>
+      </div>
+      <form id="devisForm">
+        <div class="form-group">
+          <label class="form-label" for="nomClient">Nom complet</label>
+          <input type="text" id="nomClient" class="form-input" placeholder="ex: Jean Tremblay" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="emailClient">Adresse courriel</label>
+          <input type="email" id="emailClient" class="form-input" placeholder="jean.tremblay@exemple.ca" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="adresseRamassage">Adresse de ramassage (Québec/Lévis)</label>
+          <input type="text" id="adresseRamassage" class="form-input" placeholder="ex: 500 Grande Allée E, Québec" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="adresseLivraison">Adresse de destination</label>
+          <input type="text" id="adresseLivraison" class="form-input" placeholder="ex: 2300 Boul. Laurier, Sainte-Foy" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="typeForfait">Forfait souhaité</label>
+          <select id="typeForfait" class="form-select">
+            <option value="Express Urbain">Express Urbain ($25)</option>
+            <option value="Région de la Capitale Nationale et Lévis" selected>Région de la Capitale Nationale et Lévis ($35)</option>
+            <option value="Sur-Mesure Entreprise">Sur-Mesure Entreprise (Devis)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+          Valider la réservation
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toastNotification">
+    <div class="toast-icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+    </div>
+    <div id="toastMessage">Demande envoyée avec succès !</div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
